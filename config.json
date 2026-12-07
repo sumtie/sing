@@ -7,7 +7,7 @@
       "listen": "::",
       "listen_port": 8080,
       "users": [{ "uuid": "PASTE_YOUR_UUID_HERE" }],
-      "transport": { "type": "ws", "path": "YOUR_PATH" }
+      "transport": { "type": "ws", "path": "YOUR_WS_PATH" }
     }
   ],
   "outbounds": [{ "type": "direct", "tag": "direct" }]
