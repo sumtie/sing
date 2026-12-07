@@ -7,7 +7,7 @@
       "listen": "::",
       "listen_port": 8080,
       "users": [{ "uuid": "PASTE_YOUR_UUID_HERE" }],
-      "transport": { "type": "ws", "path": "/vless" }
+      "transport": { "type": "ws", "path": "YOUR_PATH" }
     }
   ],
   "outbounds": [{ "type": "direct", "tag": "direct" }]
